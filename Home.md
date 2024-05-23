@@ -25,3 +25,7 @@ This is a port of RHH's pokeemerald-expansion Pokemon debug menu, minus any Expa
 This is a port of RHH's pokeemerald-expansion battle debug menu, minus any Expansion-specific functionality. You can activate it by pressing Select in battle. You press Start to advance to the next battler (not L&R like Expansion because of the help system).
 
 ![battle_debug_demonstration](https://github.com/ravepossum/pokefirered/assets/145081120/a6bca32f-3abe-4248-a801-c63d4e8f72ff)
+
+# SBird's Dynamic Multichoice (sbird_multichoice)
+
+This is simply a port of SBird's dynamic multichoice branch from pokeemerald. [See the documentation here for use](https://www.pokecommunity.com/threads/event-scripts-dynamic-multichoice.489984/). No need to credit me for this simple port, but make sure to credit SBird :)
