@@ -1,5 +1,17 @@
 # RavePossum's pokefirered Feature Branches
 
+This is a feature branch repo for [pret's pokefirered decomp](https://github.com/pret/pokefirered).
+
+## Install instructions for any branch:
+
+With a clean working directory, run the following commands:
+```bash
+git remote add ravepossum https://github.com/ravepossum/pokefirered.git
+git pull ravepossum <branch name goes here>
+```
+
+Then sort out any merge conflicts and commit the merge.
+
 # Full Debug Suite (debug_suite)
 
 This includes all 3 debug menu branches below ported from [pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion). Credits for all original functionality go to TheXaman and the contributors to pokeemerald-expansion in RHH. 
