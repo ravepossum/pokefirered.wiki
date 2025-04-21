@@ -16,7 +16,7 @@ Then sort out any merge conflicts and commit the merge.
 
 This includes all 3 debug menu branches below ported from [pokeemerald-expansion](https://github.com/rh-hideout/pokeemerald-expansion). Credits for all original functionality go to TheXaman and the contributors to pokeemerald-expansion in RHH. 
 
-**Please credit them and myself if you take advantage of any of these tools**.
+Please credit them and myself if you take advantage of any of these tools.
 
 Also please reach out to me here or on discord (@ravepossum) if you find any bugs with these branches.
 
